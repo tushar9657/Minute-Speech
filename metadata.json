@@ -1,0 +1,5 @@
+{
+  "name": "Impromptu Speaking Coach",
+  "description": "Improve your impromptu speaking with AI-generated topics, real-time recording, and detailed feedback.",
+  "requestFramePermissions": ["microphone"]
+}
